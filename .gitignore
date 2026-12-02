@@ -1,0 +1,14 @@
+# Build output and dependencies
+build/
+node_modules/
+package-lock.json
+
+# waf state (contains the whole local environment)
+.lock-waf*
+.waf*
+
+# CloudPebble archive, created by pb.ps1 zip
+cloudpebble/*.zip
+
+__pycache__/
+*.pyc

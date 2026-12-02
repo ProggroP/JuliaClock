@@ -1,0 +1,7 @@
+{
+  "presets": [
+    { "name": "ocean",  "settings": { "SCHEME": 0 } },
+    { "name": "fire",   "settings": { "SCHEME": 1 } },
+    { "name": "violet", "settings": { "SCHEME": 2 } }
+  ]
+}

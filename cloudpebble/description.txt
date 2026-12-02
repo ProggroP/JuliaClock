@@ -1,0 +1,42 @@
+Julia Clock - Rebble App Store listing
+
+Updated with every release. English, plain text, every paragraph and list
+item on ONE line (the store keeps line breaks as they are). Check with
+.\pb.ps1 finish julia_clock
+
+-------------------------------------------------------------------------
+
+TITLE
+
+Julia Clock
+
+
+TAGLINE
+
+A new Julia set every minute.
+
+
+DESCRIPTION
+
+The watchface draws a different Julia set for every minute. Over twelve hours the shape travels once around the Mandelbrot set and then starts again.
+
+The time sits at the top and the date at the bottom, so the fractal stays in view. Made for Pebble Time 2 and Pebble Round 2.
+
+
+SETTINGS
+
+- Colour scheme - Ocean, Fire or Violet.
+
+12 or 24 hour format follows the watch setting.
+
+
+CATEGORY
+
+Watchfaces
+
+
+RELEASE NOTES
+
+1.0.0
+
+First release.
